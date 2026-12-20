@@ -1,0 +1,15 @@
+{
+  "Schema": 1,
+  "RuleTitle": "公司成形图示例",
+  "DefaultSheet": "自动",
+  "MainDirection": "自动",
+  "NumberField": "图号;代号;图纸编号;图纸号;零件图号;Drawing Number",
+  "ShowIso": true,
+  "IncludeTable": true,
+  "DimGap": 8,
+  "HoleTableThreshold": 20,
+  "TitleWidth": 180,
+  "TitleHeight": 58,
+  "UseReference": true,
+  "ManualChecks": "核对图号、版次、材料、板厚和表面处理。\r\n核对安装基准、孔位、未注公差及配合要求。\r\n焊接组件核对焊缝位置、焊脚、焊接要求和装配基准。"
+}
