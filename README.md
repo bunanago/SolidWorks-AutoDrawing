@@ -4,7 +4,7 @@
 
 A Windows add-in for SOLIDWORKS. Generate linked drawings from saved parts, select components in an assembly, assign materials by configuration, and export a categorized BOM. The interface and drawing defaults are designed for Chinese-language workflows.
 
-[下载源码 ZIP](https://github.com/18557542120/SolidWorks-AutoDrawing/archive/refs/heads/main.zip) · [使用指南](docs/01%20使用指南.md) · [版本记录](CHANGELOG.md) · [MIT](LICENSE)
+[下载源码 ZIP](https://github.com/bunanago/SolidWorks-AutoDrawing/archive/refs/heads/main.zip) · [使用指南](docs/01%20使用指南.md) · [版本记录](CHANGELOG.md) · [MIT](LICENSE)
 
 | 零件出图 | 装配体点选 | 材料库 |
 |:---:|:---:|:---:|
@@ -63,6 +63,6 @@ $api = 'C:\Program Files\SOLIDWORKS Corp\SOLIDWORKS\api\redist'
 
 ## 参与项目
 
-欢迎提交 [Issue](https://github.com/18557542120/SolidWorks-AutoDrawing/issues) 和可重复验证的改进。请使用脱敏的合成样件。参阅 [贡献指南](CONTRIBUTING.md)。
+欢迎提交 [Issue](https://github.com/bunanago/SolidWorks-AutoDrawing/issues) 和可重复验证的改进。请使用脱敏的合成样件。参阅 [贡献指南](CONTRIBUTING.md)。
 
 本项目为独立开发的第三方插件，与 SOLIDWORKS 官方无隶属或背书关系。原始代码和自有文档按 [MIT 许可](LICENSE) 提供。第三方商标、标准、软件、接口程序集和链接资料归原权利人所有。
